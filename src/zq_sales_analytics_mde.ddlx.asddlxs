@@ -1,0 +1,73 @@
+@Metadata.layer: #CORE
+
+annotate entity ZQ_SALES_ANALYTICS
+with
+{
+
+
+@UI.lineItem:
+[
+{
+position: 10,
+label: 'Customer'
+}
+]
+customer_name;
+
+
+@UI.lineItem:
+[
+{
+position: 20,
+label: 'Material'
+}
+]
+material_name;
+
+
+@UI.lineItem:
+[
+{
+position: 30,
+label: 'Region'
+}
+]
+region;
+
+
+@UI.lineItem:
+[
+{
+position: 40,
+label: 'Sales Value'
+}
+]
+
+@UI.dataPoint:
+{
+title: 'Total Sales Value'
+}
+
+total_value;
+
+
+@UI.lineItem:
+[
+{
+position: 50,
+label: 'Status'
+}
+]
+status;
+
+
+@UI.lineItem:
+[
+{
+position: 60,
+label: 'Delivery Status'
+}
+]
+delivery_status;
+
+}

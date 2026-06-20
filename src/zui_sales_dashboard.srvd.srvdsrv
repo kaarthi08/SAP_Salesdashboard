@@ -1,0 +1,9 @@
+@EndUserText.label: 'Sales Dashboard Service'
+define service ZUI_SALES_DASHBOARD {
+  expose ZQ_SALES_ANALYTICS;
+  expose ZC_SALES_KPI;
+  expose ZC_TOP_CUSTOMER;
+  expose ZC_TOP_MATERIAL;
+  expose ZC_REGION_SALES;
+  expose ZC_SALES_DASHBOARD;
+}
